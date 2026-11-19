@@ -1,0 +1,66 @@
+/* Admin styles specific to Soge Lookup: the statistics cards and the small
+   inline bars used in the statistics and languages tables. Everything else
+   comes from the shared Lynbro admin stylesheet. */
+
+.soge-stat-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 12px 0 16px;
+}
+
+.soge-stat {
+  flex: 1 1 150px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 14px 16px;
+  background: #fff;
+  border: 1px solid #dcdcde;
+  border-left: 3px solid #1a7f5a;
+  border-radius: 4px;
+}
+
+.soge-stat__value {
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.2;
+  color: #1d2327;
+  font-variant-numeric: tabular-nums;
+}
+
+.soge-stat__label {
+  font-size: 12px;
+  color: #646970;
+}
+
+.soge-bar {
+  display: inline-block;
+  height: 10px;
+  min-width: 2px;
+  vertical-align: middle;
+  background: #1a7f5a;
+  border-radius: 2px;
+}
+
+.soge-bar--cache {
+  background: #a7d9c5;
+}
+
+.soge-row--current td {
+  background: #f2fbf7;
+}
+
+@media screen and (max-width: 782px) {
+  .soge-stat {
+    flex-basis: 100%;
+  }
+}
+
+.soge-review-ask {
+	border-left: 3px solid #1a7f5a;
+}
+
+.soge-review-ask p:first-child {
+	margin-top: 0;
+}

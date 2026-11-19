@@ -1,0 +1,6 @@
+<?php
+// Dependency manifest for edit.js (hand-written — no build step).
+return array(
+	'dependencies' => array( 'wp-blocks', 'wp-element', 'wp-block-editor', 'wp-components', 'wp-i18n' ),
+	'version'      => '0.1.0',
+);

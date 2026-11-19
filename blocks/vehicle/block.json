@@ -1,0 +1,22 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "soge-lookup/vehicle",
+  "title": "Soge.dk Vehicle Lookup",
+  "category": "widgets",
+  "icon": "car",
+  "description": "Danish vehicle lookup (nummerplade/VIN) via Soge.dk — a visitor search form or a fixed vehicle card.",
+  "keywords": ["vehicle", "nummerplade", "dmr", "soge", "denmark"],
+  "version": "0.1.0",
+  "textdomain": "lynbro-soge-lookup",
+  "attributes": {
+    "identifier": { "type": "string", "default": "" }
+  },
+  "supports": {
+    "html": false,
+    "align": ["wide"]
+  },
+  "editorScript": "file:./edit.js",
+  "style": "soge-lookup",
+  "render": "file:./render.php"
+}

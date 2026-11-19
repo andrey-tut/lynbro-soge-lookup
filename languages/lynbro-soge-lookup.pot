@@ -1,0 +1,2128 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the lynbro-soge-lookup 0.5.9 package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: lynbro-soge-lookup 0.5.9\n"
+"Report-Msgid-Bugs-To: https://soge.dk\n"
+"POT-Creation-Date: 2026-11-11 16:33+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: admin/class-admin-tabs.php:38 includes/class-elementor-prefill-widget.php:48
+#: blocks/prefill/edit.js:78
+msgid "Lookups"
+msgstr ""
+
+#: admin/class-admin-tabs.php:41
+msgid "Requests to Soge.dk"
+msgstr ""
+
+#: admin/class-admin-tabs.php:42
+msgid "Served from cache"
+msgstr ""
+
+#: admin/class-admin-tabs.php:44
+msgid "Saved by caching"
+msgstr ""
+
+#: admin/class-admin-tabs.php:46
+#, php-format
+msgid "%s%%"
+msgstr ""
+
+#: admin/class-admin-tabs.php:48 admin/class-admin-tabs.php:118
+msgid "Errors"
+msgstr ""
+
+#: admin/class-admin-tabs.php:52
+msgid ""
+"Answers served from cache never touch your Soge.dk monthly quota. Raising "
+"the cache lifetime under Settings raises this share."
+msgstr ""
+
+#: admin/class-admin-tabs.php:58
+#, php-format
+msgid "Last request: %s ago."
+msgstr ""
+
+#: admin/class-admin-tabs.php:70
+msgid "Vehicle cards (DMR)"
+msgstr ""
+
+#: admin/class-admin-tabs.php:71
+msgid "Company lookups (CVR)"
+msgstr ""
+
+#: admin/class-admin-tabs.php:72
+msgid "Extended vehicle sections"
+msgstr ""
+
+#: admin/class-admin-tabs.php:77
+msgid "What is being looked up"
+msgstr ""
+
+#: admin/class-admin-tabs.php:95
+msgid ""
+"Each extended section is a separate live call to an external registry — that "
+"is why only three are enabled by default under Integrations."
+msgstr ""
+
+#: admin/class-admin-tabs.php:110
+msgid "Last 14 days"
+msgstr ""
+
+#: admin/class-admin-tabs.php:114
+msgid "Day"
+msgstr ""
+
+#: admin/class-admin-tabs.php:115
+msgid "Activity"
+msgstr ""
+
+#: admin/class-admin-tabs.php:116
+msgid "To Soge.dk"
+msgstr ""
+
+#: admin/class-admin-tabs.php:117
+msgid "From cache"
+msgstr ""
+
+#: admin/class-admin-tabs.php:147 admin/class-admin-tabs.php:551
+msgid "Privacy"
+msgstr ""
+
+#: admin/class-admin-tabs.php:148
+msgid ""
+"These counters live in your own database and are never sent anywhere. No "
+"visitor IP, no searched plate or CVR and no personal data is stored in them."
+msgstr ""
+
+#: admin/class-admin-tabs.php:149
+msgid "Reset statistics"
+msgstr ""
+
+#: admin/class-admin-tabs.php:182
+msgid "Request log"
+msgstr ""
+
+#: admin/class-admin-tabs.php:184
+msgid ""
+"Failed calls to Soge.dk, so you can tell a wrong key from an expired plan "
+"from a network problem. Successful lookups are not logged, and neither is "
+"anything a visitor typed."
+msgstr ""
+
+#: admin/class-admin-tabs.php:187
+msgid "Nothing logged — every call so far has succeeded."
+msgstr ""
+
+#: admin/class-admin-tabs.php:192 admin/class-admin.php:487
+msgid "Time"
+msgstr ""
+
+#: admin/class-admin-tabs.php:193 admin/class-admin.php:488
+msgid "Endpoint"
+msgstr ""
+
+#: admin/class-admin-tabs.php:194 admin/class-admin.php:489
+#: includes/class-meta.php:44 includes/class-render.php:127
+#: includes/class-render.php:832
+msgid "Status"
+msgstr ""
+
+#: admin/class-admin-tabs.php:195
+msgid "What it means"
+msgstr ""
+
+#: admin/class-admin-tabs.php:215
+msgid "Clear log"
+msgstr ""
+
+#: admin/class-admin-tabs.php:229
+msgid ""
+"Your server could not reach soge.dk at all — usually a firewall or DNS "
+"problem."
+msgstr ""
+
+#: admin/class-admin-tabs.php:230
+msgid "The API key was rejected. Check it under Settings."
+msgstr ""
+
+#: admin/class-admin-tabs.php:231 includes/class-render.php:80
+msgid "This data is not included in your Soge.dk plan."
+msgstr ""
+
+#: admin/class-admin-tabs.php:232
+msgid ""
+"Either your plan does not cover this, or the key is in use from another "
+"device — rotate it on Soge.dk."
+msgstr ""
+
+#: admin/class-admin-tabs.php:233
+msgid "Too many requests. A longer cache lifetime under Settings will help."
+msgstr ""
+
+#: admin/class-admin-tabs.php:234
+msgid "Soge.dk had a server-side problem. Nothing to fix on your side."
+msgstr ""
+
+#: admin/class-admin-tabs.php:252
+msgid "This site"
+msgstr ""
+
+#: admin/class-admin-tabs.php:255
+msgid "Site language"
+msgstr ""
+
+#: admin/class-admin-tabs.php:259 admin/class-admin-tabs.php:274
+msgid "Translation installed"
+msgstr ""
+
+#: admin/class-admin-tabs.php:261 admin/class-admin-tabs.php:296
+msgid "English"
+msgstr ""
+
+#: admin/class-admin-tabs.php:264
+msgid ""
+"Result cards and forms follow the site language. Change it under Settings → "
+"General."
+msgstr ""
+
+#: admin/class-admin-tabs.php:270
+msgid "Your admin language"
+msgstr ""
+
+#: admin/class-admin-tabs.php:277
+msgid ""
+"Set in your user profile — that is why this screen may not match the site "
+"language."
+msgstr ""
+
+#: admin/class-admin-tabs.php:289
+msgid "Links to Soge.dk"
+msgstr ""
+
+#: admin/class-admin-tabs.php:292
+msgid "Report link language"
+msgstr ""
+
+#: admin/class-admin-tabs.php:295
+msgid "Danish"
+msgstr ""
+
+#: admin/class-admin-tabs.php:297
+msgid "Ukrainian"
+msgstr ""
+
+#: admin/class-admin-tabs.php:299
+msgid ""
+"Language of the \"full report\" links that open on Soge.dk. This is a "
+"property of the link, not a translation of the plugin — the plugin itself "
+"follows the WordPress language above."
+msgstr ""
+
+#: admin/class-admin-tabs.php:308
+msgid "Translations"
+msgstr ""
+
+#: admin/class-admin-tabs.php:310
+msgid ""
+"Translations are delivered by WordPress itself, from translate.wordpress.org "
+"— the same place any WordPress speaker can contribute them. WordPress "
+"downloads and updates them for you; nothing to install by hand."
+msgstr ""
+
+#: admin/class-admin-tabs.php:314
+msgid "Installed on this site:"
+msgstr ""
+
+#: admin/class-admin-tabs.php:321
+msgid "In use"
+msgstr ""
+
+#: admin/class-admin-tabs.php:328
+msgid ""
+"No translation is installed for this site yet. WordPress fetches one "
+"automatically once it exists for your language."
+msgstr ""
+
+#: admin/class-admin-tabs.php:332
+msgid ""
+"Danish, Ukrainian and Russian are checked by a speaker. The rest started as "
+"drafts, so if a phrase reads awkwardly in your language, you are almost "
+"certainly right — and a correction reaches every site running this plugin."
+msgstr ""
+
+#: admin/class-admin-tabs.php:336
+msgid "Translate on WordPress.org"
+msgstr ""
+
+#: admin/class-admin-tabs.php:339
+msgid "Read the drafts on GitHub"
+msgstr ""
+
+#: admin/class-admin-tabs.php:343
+msgid ""
+"Both routes end in the same place. WordPress.org is where a translation "
+"becomes the one users receive; GitHub is where you can read and correct the "
+"drafts without an account, in a plain text file."
+msgstr ""
+
+#: admin/class-admin-tabs.php:435 admin/class-admin-tabs.php:478
+msgid "Send feedback"
+msgstr ""
+
+#: admin/class-admin-tabs.php:437
+msgid ""
+"Missing a field, a form plugin or a piece of registry data? Found something "
+"that behaves oddly? Tell us directly — this is read by the people who write "
+"the plugin. Nothing is sent until you click Send."
+msgstr ""
+
+#: admin/class-admin-tabs.php:445
+msgid "Category"
+msgstr ""
+
+#: admin/class-admin-tabs.php:455 admin/class-admin.php:490
+msgid "Message"
+msgstr ""
+
+#: admin/class-admin-tabs.php:458
+msgid ""
+"What is missing, what went wrong, or what would make this plugin better for "
+"you…"
+msgstr ""
+
+#: admin/class-admin-tabs.php:462
+msgid "Your email (optional)"
+msgstr ""
+
+#: admin/class-admin-tabs.php:465
+msgid "Only if you would like a reply. Leave it empty to write anonymously."
+msgstr ""
+
+#: admin/class-admin-tabs.php:473
+#, php-format
+msgid ""
+"Your message, the plugin version and your site domain are sent to the Lynbro "
+"portal at %s. No visitor data and nothing from your lookups is included."
+msgstr ""
+
+#: admin/class-admin-tabs.php:483
+msgid "Public support"
+msgstr ""
+
+#: admin/class-admin-tabs.php:484
+msgid "Prefer a public thread, so other site owners can find the answer too?"
+msgstr ""
+
+#: admin/class-admin-tabs.php:487
+msgid "Support forum"
+msgstr ""
+
+#: admin/class-admin-tabs.php:501
+msgid "About Lynbro Soge Lookup"
+msgstr ""
+
+#: admin/class-admin-tabs.php:503
+msgid ""
+"Lynbro Soge Lookup is the official WordPress client for Soge.dk: Danish "
+"vehicle records from the Motor Register (DMR) and company records from the "
+"Central Business Register (CVR), on your own site. The plugin itself is free "
+"and complete — nothing in it is switched off to sell you something later. "
+"What you pay for, if you ever do, is the data plan on Soge.dk."
+msgstr ""
+
+#: admin/class-admin-tabs.php:507
+msgid "Visit Soge.dk"
+msgstr ""
+
+#: admin/class-admin-tabs.php:510
+msgid "Get support"
+msgstr ""
+
+#: admin/class-admin-tabs.php:513
+msgid "★ Leave a review"
+msgstr ""
+
+#: admin/class-admin-tabs.php:516
+msgid "Lynbro"
+msgstr ""
+
+#: admin/class-admin-tabs.php:522
+msgid "Version & updates"
+msgstr ""
+
+#: admin/class-admin-tabs.php:525
+msgid "Installed version"
+msgstr ""
+
+#: admin/class-admin-tabs.php:529
+msgid "Updates"
+msgstr ""
+
+#: admin/class-admin-tabs.php:532
+msgid ""
+"Updates arrive through WordPress.org like any other plugin. There is no "
+"custom updater, no licence check and no call home."
+msgstr ""
+
+#: admin/class-admin-tabs.php:533
+msgid "View changelog"
+msgstr ""
+
+#: admin/class-admin-tabs.php:541
+msgid "Where the data comes from"
+msgstr ""
+
+#: admin/class-admin-tabs.php:543
+msgid ""
+"Vehicle data originates in the Danish Motor Register (Motorregisteret / DMR) "
+"and company data in the Central Business Register (CVR), both public Danish "
+"registries, delivered to your site through the Soge.dk API. Registry records "
+"change; always check the official source before acting on anything that "
+"matters."
+msgstr ""
+
+#: admin/class-admin-tabs.php:546
+msgid ""
+"This plugin is published by Lynbro and is not affiliated with, or endorsed "
+"by, the Danish Motor Register, the Central Business Register or any public "
+"authority."
+msgstr ""
+
+#: admin/class-admin-tabs.php:553
+msgid ""
+"Lookups are proxied through your own site, so your API key never reaches a "
+"visitor's browser. The plugin stores counters, a log of failed calls and the "
+"cached answers — no visitor IP addresses in readable form, and no personal "
+"data of your visitors. The only thing ever sent to Lynbro is a feedback "
+"message you write and submit yourself."
+msgstr ""
+
+#: admin/class-admin.php:30
+msgid "Soge Lookup — CVR & DMR"
+msgstr ""
+
+#: admin/class-admin.php:31 includes/class-elementor.php:34
+#: includes/lynbro-core/lynbro-core.php:551
+msgid "Soge Lookup"
+msgstr ""
+
+#: admin/class-admin.php:146
+msgid "Testing…"
+msgstr ""
+
+#: admin/class-admin.php:147
+msgid "Test failed — could not reach this site's REST API."
+msgstr ""
+
+#: admin/class-admin.php:161 admin/class-admin.php:175
+msgid "Settings"
+msgstr ""
+
+#: admin/class-admin.php:173 admin/class-admin.php:279
+msgid "Dashboard"
+msgstr ""
+
+#: admin/class-admin.php:174
+msgid "Integrations"
+msgstr ""
+
+#: admin/class-admin.php:176
+msgid "Languages"
+msgstr ""
+
+#: admin/class-admin.php:177
+msgid "Statistics"
+msgstr ""
+
+#: admin/class-admin.php:178
+msgid "Log"
+msgstr ""
+
+#: admin/class-admin.php:179 includes/class-render.php:129
+msgid "Usage"
+msgstr ""
+
+#: admin/class-admin.php:180 includes/lynbro-core/lynbro-core.php:1626
+msgid "Tools"
+msgstr ""
+
+#: admin/class-admin.php:181
+msgid "Feedback"
+msgstr ""
+
+#: admin/class-admin.php:182
+msgid "About"
+msgstr ""
+
+#: admin/class-admin.php:201 admin/class-admin.php:652
+#: admin/class-admin.php:666 admin/class-admin.php:680
+#: includes/class-onboarding.php:126 includes/lynbro-core/lynbro-core.php:764
+#: includes/lynbro-core/lynbro-core.php:1534
+#: includes/lynbro-core/lynbro-core.php:1739
+#: includes/lynbro-core/lynbro-core.php:1765
+msgid "Insufficient permissions."
+msgstr ""
+
+#: admin/class-admin.php:208
+msgid "Lynbro Soge Lookup — CVR & DMR"
+msgstr ""
+
+#: admin/class-admin.php:210
+msgid ""
+"Danish vehicle (DMR) and company (CVR) lookups on your site, powered by the "
+"official Soge.dk API."
+msgstr ""
+
+#: admin/class-admin.php:268
+msgid "Form prefill — vehicle × company"
+msgstr ""
+
+#: admin/class-admin.php:270
+msgid ""
+"Add the “Soge.dk Form Prefill” block (or the [soge_prefill] shortcode) to "
+"any page with a form. The visitor types a Danish plate/VIN and/or a CVR, and "
+"your fields fill automatically — vehicle details from DMR, company & billing "
+"details from CVR. Works with WooCommerce, Contact Form 7, WPForms, Gravity, "
+"Fluent, Elementor, booking forms and plain HTML."
+msgstr ""
+
+#: admin/class-admin.php:274
+msgid "Action needed"
+msgstr ""
+
+#: admin/class-admin.php:278
+#, php-format
+msgid ""
+"Add and test your Soge.dk API key on the %s first — prefill uses the same "
+"key."
+msgstr ""
+
+#: admin/class-admin.php:284
+msgid "Ready"
+msgstr ""
+
+#: admin/class-admin.php:284
+msgid "Your API key is saved — prefill is ready to use."
+msgstr ""
+
+#: admin/class-admin.php:293
+msgid "Where prefill runs"
+msgstr ""
+
+#: admin/class-admin.php:294
+msgid ""
+"Turn autofill on for the plugins you use. Plugins detected on this site are "
+"marked. With auto-fill on, the widget finds common fields (WooCommerce "
+"billing, address fields) for you — no selectors needed."
+msgstr ""
+
+#: admin/class-admin.php:307
+msgid "Active on this site"
+msgstr ""
+
+#: admin/class-admin.php:309
+msgid "Not detected"
+msgstr ""
+
+#: admin/class-admin.php:316
+msgid "Enabled"
+msgstr ""
+
+#: admin/class-admin.php:324
+msgid "Options"
+msgstr ""
+
+#: admin/class-admin.php:327 blocks/prefill/edit.js:88
+msgid "Auto-fill matching fields"
+msgstr ""
+
+#: admin/class-admin.php:331
+msgid "Detect and fill common form fields automatically (recommended)"
+msgstr ""
+
+#: admin/class-admin.php:333
+msgid ""
+"Matches company/address fields by known plugin markup and by field label/"
+"name. Turn off to fill only the selectors you map explicitly."
+msgstr ""
+
+#: admin/class-admin.php:337 admin/class-admin.php:340
+msgid "Extended vehicle data"
+msgstr ""
+
+#: admin/class-admin.php:354
+msgid ""
+"Shown under a vehicle card, loaded after the page appears so they never slow "
+"it down. Each one is a separate live query to an external registry, so "
+"switching on everything makes the extra data take longer to arrive. Sections "
+"your Soge.dk plan does not include are skipped."
+msgstr ""
+
+#: admin/class-admin.php:360
+msgid "WooCommerce “fits your car?”"
+msgstr ""
+
+#: admin/class-admin.php:364
+msgid ""
+"Show a plate-lookup box on product pages that checks if the part fits the "
+"customer’s car"
+msgstr ""
+
+#: admin/class-admin.php:367
+msgid "WooCommerce is not active on this site."
+msgstr ""
+
+#: admin/class-admin.php:373
+#, php-format
+msgid ""
+"Match against the product attribute %s (the make). Tag products with this "
+"attribute; the filter soge_lookup_fitment_attribute can change it."
+msgstr ""
+
+#: admin/class-admin.php:388
+msgid "Field reference"
+msgstr ""
+
+#: admin/class-admin.php:389
+msgid ""
+"For custom fields (or to be precise), map each role to a CSS selector — in "
+"the block sidebar, the Elementor widget, or the shortcode below. A “preset” "
+"fills WooCommerce/Contact Form 7/Elementor selectors for you."
+msgstr ""
+
+#: admin/class-admin.php:392
+msgid "Vehicle (plate/VIN)"
+msgstr ""
+
+#: admin/class-admin.php:394 admin/class-admin.php:406
+msgid "Attribute"
+msgstr ""
+
+#: admin/class-admin.php:394 admin/class-admin.php:406
+msgid "Fills"
+msgstr ""
+
+#: admin/class-admin.php:404
+msgid "Company (CVR)"
+msgstr ""
+
+#: admin/class-admin.php:416
+msgid "Shortcode example:"
+msgstr ""
+
+#: admin/class-admin.php:443
+msgid "Connection"
+msgstr ""
+
+#: admin/class-admin.php:445
+msgid "An API key is saved (stored encrypted)."
+msgstr ""
+
+#: admin/class-admin.php:447
+msgid "Test connection"
+msgstr ""
+
+#: admin/class-admin.php:451
+msgid ""
+"No API key yet. Get a free key on Soge.dk (no card required), then paste it "
+"under Settings."
+msgstr ""
+
+#: admin/class-admin.php:453
+msgid "Get a free API key"
+msgstr ""
+
+#: admin/class-admin.php:454
+msgid "Open Settings"
+msgstr ""
+
+#: admin/class-admin.php:460
+msgid "At a glance"
+msgstr ""
+
+#: admin/class-admin.php:465
+#, php-format
+msgid "API requests made: %1$s · served from cache: %2$s"
+msgstr ""
+
+#: admin/class-admin.php:471
+msgid "Cached answers do not count against your Soge.dk monthly quota."
+msgstr ""
+
+#: admin/class-admin.php:473
+msgid "See statistics"
+msgstr ""
+
+#: admin/class-admin.php:474
+msgid "Shortcodes & blocks"
+msgstr ""
+
+#: admin/class-admin.php:475
+msgid "Form prefill"
+msgstr ""
+
+#: admin/class-admin.php:480
+msgid "Recent errors"
+msgstr ""
+
+#: admin/class-admin.php:482
+msgid "No errors logged. 🎉"
+msgstr ""
+
+#: admin/class-admin.php:504
+msgid "Open the full log"
+msgstr ""
+
+#: admin/class-admin.php:521
+msgid "Soge.dk API"
+msgstr ""
+
+#: admin/class-admin.php:524
+msgid "API key"
+msgstr ""
+
+#: admin/class-admin.php:528
+msgid "•••••••• (saved)"
+msgstr ""
+
+#: admin/class-admin.php:528
+msgid "Paste your key"
+msgstr ""
+
+#: admin/class-admin.php:530
+msgid ""
+"Stored encrypted, used only server-side. Leave empty to keep the saved key; "
+"enter \"-\" to remove it."
+msgstr ""
+
+#: admin/class-admin.php:531
+msgid "Get a free key"
+msgstr ""
+
+#: admin/class-admin.php:536
+msgid "Cache lifetime (hours)"
+msgstr ""
+
+#: admin/class-admin.php:540
+msgid "Default: 24"
+msgstr ""
+
+#: admin/class-admin.php:541
+msgid ""
+"1–48. Soge.dk terms allow caching for up to 48 hours; registry data updates "
+"weekly. A longer cache saves your monthly quota."
+msgstr ""
+
+#: admin/class-admin.php:545
+msgid "Visitor rate limit (per minute)"
+msgstr ""
+
+#: admin/class-admin.php:549
+msgid "Default: 10"
+msgstr ""
+
+#: admin/class-admin.php:550
+msgid ""
+"Maximum lookups per visitor IP per minute on the public search forms. "
+"Protects your Soge.dk quota. Only a salted hash of the IP is stored."
+msgstr ""
+
+#: admin/class-admin.php:557
+msgid "Display"
+msgstr ""
+
+#: admin/class-admin.php:560
+msgid "Report links"
+msgstr ""
+
+#: admin/class-admin.php:564
+msgid "Show a \"View the full report on Soge.dk\" link under result cards"
+msgstr ""
+
+#: admin/class-admin.php:569
+msgid "Plan-dependent data"
+msgstr ""
+
+#: admin/class-admin.php:573
+msgid ""
+"Request extended data (inspection history, insurance, recalls) when your "
+"Soge.dk plan includes it"
+msgstr ""
+
+#: admin/class-admin.php:575
+msgid ""
+"If your plan does not include an endpoint, the section is simply skipped."
+msgstr ""
+
+#: admin/class-admin.php:591
+msgid "Shortcodes"
+msgstr ""
+
+#: admin/class-admin.php:596
+msgid "Vehicle search form (visitors enter a plate or VIN)."
+msgstr ""
+
+#: admin/class-admin.php:600
+msgid "Fixed vehicle card rendered into the page (SEO-indexable)."
+msgstr ""
+
+#: admin/class-admin.php:604
+msgid "Company search form (CVR number or name)."
+msgstr ""
+
+#: admin/class-admin.php:608
+msgid "Fixed company card — e.g. your own company details."
+msgstr ""
+
+#: admin/class-admin.php:614
+msgid "Blocks & widget"
+msgstr ""
+
+#: admin/class-admin.php:615
+msgid ""
+"In the block editor, add \"Soge.dk Vehicle Lookup\" or \"Soge.dk Company "
+"Lookup\". Classic themes can use the \"Lynbro Soge Lookup\" widget under "
+"Appearance → Widgets."
+msgstr ""
+
+#: admin/class-admin.php:616
+msgid ""
+"All lookups run through your own site (REST proxy) — the API key never "
+"reaches visitors' browsers. Results are cached to spare your monthly quota."
+msgstr ""
+
+#: admin/class-admin.php:637 includes/lynbro-core/lynbro-core.php:491
+msgid "Cache"
+msgstr ""
+
+#: admin/class-admin.php:638
+msgid ""
+"Cached Soge.dk answers are stored as transients and expire on their own. "
+"Flush them to force fresh data on the next lookup."
+msgstr ""
+
+#: admin/class-admin.php:639
+msgid "Flush lookup cache"
+msgstr ""
+
+#: includes/class-elementor-prefill-widget.php:21
+msgid "Soge Lookup Prefill"
+msgstr ""
+
+#: includes/class-elementor-prefill-widget.php:42
+msgid "Prefill"
+msgstr ""
+
+#: includes/class-elementor-prefill-widget.php:52 blocks/prefill/edit.js:81
+msgid "Vehicle + Company"
+msgstr ""
+
+#: includes/class-elementor-prefill-widget.php:53 blocks/prefill/edit.js:82
+msgid "Vehicle only"
+msgstr ""
+
+#: includes/class-elementor-prefill-widget.php:54 blocks/prefill/edit.js:83
+msgid "Company only"
+msgstr ""
+
+#: includes/class-elementor-prefill-widget.php:69
+#, php-format
+msgid "%s → selector"
+msgstr ""
+
+#: includes/class-integrations.php:29
+msgid "Vehicle (make + model)"
+msgstr ""
+
+#: includes/class-integrations.php:30 includes/class-render.php:121
+msgid "Make"
+msgstr ""
+
+#: includes/class-integrations.php:31 includes/class-render.php:122
+msgid "Model"
+msgstr ""
+
+#: includes/class-integrations.php:32 includes/class-render.php:123
+msgid "Variant"
+msgstr ""
+
+#: includes/class-integrations.php:33 includes/class-render.php:124
+msgid "Registration"
+msgstr ""
+
+#: includes/class-integrations.php:34 includes/class-render.php:125
+msgid "VIN"
+msgstr ""
+
+#: includes/class-integrations.php:35 includes/class-render.php:126
+msgid "First registered"
+msgstr ""
+
+#: includes/class-integrations.php:36 includes/class-render.php:131
+msgid "Fuel"
+msgstr ""
+
+#: includes/class-integrations.php:37 includes/class-render.php:135
+msgid "Model year"
+msgstr ""
+
+#: includes/class-integrations.php:40
+msgid "Company name"
+msgstr ""
+
+#: includes/class-integrations.php:41
+msgid "CVR number"
+msgstr ""
+
+#: includes/class-integrations.php:42
+msgid "VAT number"
+msgstr ""
+
+#: includes/class-integrations.php:43
+msgid "Full address"
+msgstr ""
+
+#: includes/class-integrations.php:44
+msgid "Street"
+msgstr ""
+
+#: includes/class-integrations.php:45
+msgid "Postcode"
+msgstr ""
+
+#: includes/class-integrations.php:46
+msgid "City"
+msgstr ""
+
+#: includes/class-integrations.php:47 includes/class-render.php:835
+msgid "Legal form"
+msgstr ""
+
+#: includes/class-integrations.php:48 includes/class-render.php:838
+msgid "Industry"
+msgstr ""
+
+#: includes/class-integrations.php:65
+msgid "WooCommerce checkout & account"
+msgstr ""
+
+#: includes/class-integrations.php:66
+msgid ""
+"A CVR fills the billing company, address, postcode and city — classic "
+"checkout and the Checkout Block."
+msgstr ""
+
+#: includes/class-integrations.php:73
+msgid "WPForms"
+msgstr ""
+
+#: includes/class-integrations.php:74
+msgid "Fills the WPForms Address field (street, postcode, city) from a CVR."
+msgstr ""
+
+#: includes/class-integrations.php:81
+msgid "Gravity Forms"
+msgstr ""
+
+#: includes/class-integrations.php:82
+msgid "Fills the Gravity Forms Address field (street, city, ZIP) from a CVR."
+msgstr ""
+
+#: includes/class-integrations.php:89
+msgid "Fluent Forms"
+msgstr ""
+
+#: includes/class-integrations.php:90
+msgid "Fills the Fluent Forms Address field (street, city, ZIP) from a CVR."
+msgstr ""
+
+#: includes/class-integrations.php:97
+msgid "Formidable Forms"
+msgstr ""
+
+#: includes/class-integrations.php:98
+msgid "Fills the Formidable Address field (line, city, ZIP) from a CVR."
+msgstr ""
+
+#: includes/class-integrations.php:105
+msgid "Easy Digital Downloads"
+msgstr ""
+
+#: includes/class-integrations.php:106
+msgid "Fills the EDD billing address (street, city, ZIP) from a CVR."
+msgstr ""
+
+#: includes/class-integrations.php:113
+msgid "Contact Form 7"
+msgstr ""
+
+#: includes/class-integrations.php:114
+msgid "Auto-matches company/address fields, or target them with a selector."
+msgstr ""
+
+#: includes/class-integrations.php:121
+msgid "Elementor Forms"
+msgstr ""
+
+#: includes/class-integrations.php:122
+msgid ""
+"A drag-and-drop “Soge Lookup Prefill” widget, plus auto-matching of form "
+"fields."
+msgstr ""
+
+#: includes/class-integrations.php:177
+msgid "WooCommerce checkout (classic)"
+msgstr ""
+
+#: includes/class-integrations.php:186
+msgid "WooCommerce checkout (Blocks)"
+msgstr ""
+
+#: includes/class-integrations.php:195
+msgid "Contact Form 7 (adjust field names)"
+msgstr ""
+
+#: includes/class-integrations.php:200
+msgid "Elementor Forms (set field IDs)"
+msgstr ""
+
+#: includes/class-integrations.php:296 includes/class-render.php:936
+#: admin/editor-panel.js:131
+msgid "Registration number or VIN"
+msgstr ""
+
+#: includes/class-integrations.php:297 includes/class-render.php:939
+msgid "Look up vehicle"
+msgstr ""
+
+#: includes/class-integrations.php:301 includes/class-render.php:937
+#: admin/editor-panel.js:132
+msgid "CVR number or company name"
+msgstr ""
+
+#: includes/class-integrations.php:302
+msgid "Look up company"
+msgstr ""
+
+#: includes/class-meta.php:45 includes/class-render.php:128
+msgid "Kind"
+msgstr ""
+
+#: includes/class-meta.php:46 includes/class-render.php:130
+msgid "Body"
+msgstr ""
+
+#: includes/class-meta.php:47 includes/class-render.php:132
+msgid "Colour"
+msgstr ""
+
+#: includes/class-meta.php:48 includes/class-render.php:139
+msgid "Engine size (ccm)"
+msgstr ""
+
+#: includes/class-meta.php:49 includes/class-render.php:140
+msgid "Power (kW)"
+msgstr ""
+
+#: includes/class-meta.php:50 includes/class-render.php:145
+#: includes/class-render.php:159
+msgid "Odometer (km)"
+msgstr ""
+
+#: includes/class-meta.php:51 includes/class-render.php:137
+msgid "CO₂ (g/km)"
+msgstr ""
+
+#: includes/class-meta.php:52 includes/class-render.php:136
+msgid "Fuel economy (km/l)"
+msgstr ""
+
+#: includes/class-meta.php:53 includes/class-render.php:146
+msgid "Total weight (kg)"
+msgstr ""
+
+#: includes/class-meta.php:144
+msgid "Soge.dk vehicle & company"
+msgstr ""
+
+#: includes/class-onboarding.php:25
+msgid "Feedback on this plugin"
+msgstr ""
+
+#: includes/class-onboarding.php:26
+msgid "Missing registry data or field"
+msgstr ""
+
+#: includes/class-onboarding.php:27
+msgid "Support for another plugin or form"
+msgstr ""
+
+#: includes/class-onboarding.php:28
+msgid "Translation correction"
+msgstr ""
+
+#: includes/class-onboarding.php:29
+msgid "Report a bug"
+msgstr ""
+
+#: includes/class-onboarding.php:66
+msgid ""
+"Has Lynbro Soge Lookup been useful on your site? A short, honest review "
+"helps other Danish site owners find it — and tells us what to build next. "
+"Only if you have a minute."
+msgstr ""
+
+#: includes/class-onboarding.php:70
+msgid "★ Write a review"
+msgstr ""
+
+#: includes/class-onboarding.php:73
+msgid "Tell us privately instead"
+msgstr ""
+
+#: includes/class-onboarding.php:76
+msgid "No thanks, don’t ask again"
+msgstr ""
+
+#: includes/class-onboarding.php:115
+#, php-format
+msgid ""
+"Enjoying Lynbro Soge Lookup? Rate it %s on WordPress.org — it genuinely "
+"helps."
+msgstr ""
+
+#: includes/class-onboarding.php:116
+msgid "Rate this plugin five stars on WordPress.org"
+msgstr ""
+
+#: includes/class-onboarding.php:199
+msgid "Thank you — your message reached us."
+msgstr ""
+
+#: includes/class-onboarding.php:200
+msgid "Please write a message before sending."
+msgstr ""
+
+#: includes/class-onboarding.php:201
+msgid ""
+"The message could not be sent. Please try again later, or use the support "
+"forum."
+msgstr ""
+
+#: includes/class-render.php:59
+msgid "View the full report on Soge.dk"
+msgstr ""
+
+#: includes/class-render.php:62
+msgid "Data: Soge.dk — official Danish registries (DMR/CVR)"
+msgstr ""
+
+#: includes/class-render.php:76
+msgid ""
+"Soge.dk Lookup is not configured yet. Add your API key in the plugin "
+"settings."
+msgstr ""
+
+#: includes/class-render.php:78
+msgid ""
+"The Soge.dk API key was rejected. Please check it in the plugin settings."
+msgstr ""
+
+#: includes/class-render.php:84
+msgid ""
+"This Soge.dk API key is already in use on other servers, and all device "
+"slots for your plan are busy. Use a separate key for this site, or rotate "
+"the key in your Soge.dk account to free the slots."
+msgstr ""
+
+#: includes/class-render.php:86
+msgid "Nothing found for that query. Please check the value and try again."
+msgstr ""
+
+#: includes/class-render.php:88
+msgid "The lookup limit has been reached for now. Please try again later."
+msgstr ""
+
+#: includes/class-render.php:90
+msgid "Could not reach Soge.dk. Please try again later."
+msgstr ""
+
+#: includes/class-render.php:92
+msgid "Lookup failed. Please try again later."
+msgstr ""
+
+#: includes/class-render.php:138
+msgid "Euro norm"
+msgstr ""
+
+#: includes/class-render.php:236
+msgid "Per year"
+msgstr ""
+
+#: includes/class-render.php:239
+msgid "Per half year"
+msgstr ""
+
+#: includes/class-render.php:242
+msgid "Efficiency class"
+msgstr ""
+
+#: includes/class-render.php:249
+msgid "Green owner tax (grøn ejerafgift)"
+msgstr ""
+
+#: includes/class-render.php:250
+msgid "Owner tax"
+msgstr ""
+
+#: includes/class-render.php:324
+msgid "Inspection history (syn)"
+msgstr ""
+
+#: includes/class-render.php:325
+msgid "Mileage history"
+msgstr ""
+
+#: includes/class-render.php:326
+msgid "Insurance"
+msgstr ""
+
+#: includes/class-render.php:327
+msgid "Debt registered on the car"
+msgstr ""
+
+#: includes/class-render.php:328
+msgid "Official valuations"
+msgstr ""
+
+#: includes/class-render.php:329
+msgid "Safety recalls"
+msgstr ""
+
+#: includes/class-render.php:330
+msgid "Battery & range"
+msgstr ""
+
+#: includes/class-render.php:331
+msgid "EU safety alerts"
+msgstr ""
+
+#: includes/class-render.php:375
+msgid "None registered"
+msgstr ""
+
+#: includes/class-render.php:396
+msgid "Debt registered"
+msgstr ""
+
+#: includes/class-render.php:435
+msgid "Report"
+msgstr ""
+
+#: includes/class-render.php:475
+msgid "Code"
+msgstr ""
+
+#: includes/class-render.php:476
+msgid "Case"
+msgstr ""
+
+#: includes/class-render.php:491
+msgid "Safety recalls for this model"
+msgstr ""
+
+#: includes/class-render.php:492
+msgid ""
+"Matched to this model — check the production period on the official notice."
+msgstr ""
+
+#: includes/class-render.php:496
+#, php-format
+msgid "Manufacturer recalls for %s"
+msgstr ""
+
+#: includes/class-render.php:497
+msgid "Manufacturer recalls"
+msgstr ""
+
+#: includes/class-render.php:498
+msgid ""
+"Published for this make — check whether your exact model and production "
+"period are affected."
+msgstr ""
+
+#: includes/class-render.php:516
+msgid "Latest reading"
+msgstr ""
+
+#: includes/class-render.php:519
+msgid "Estimated today"
+msgstr ""
+
+#: includes/class-render.php:522
+msgid "Average per year"
+msgstr ""
+
+#: includes/class-render.php:525
+msgid "Odometer rollback"
+msgstr ""
+
+#: includes/class-render.php:526
+msgid "Warning — a lower reading was recorded later"
+msgstr ""
+
+#: includes/class-render.php:527
+msgid "No sign of rollback"
+msgstr ""
+
+#: includes/class-render.php:609 includes/class-render.php:658
+msgid "Yes"
+msgstr ""
+
+#: includes/class-render.php:609
+msgid "No"
+msgstr ""
+
+#: includes/class-render.php:648
+msgid "Power (hp)"
+msgstr ""
+
+#: includes/class-render.php:653
+msgid "Environmental zone"
+msgstr ""
+
+#: includes/class-render.php:654
+msgid "Allowed"
+msgstr ""
+
+#: includes/class-render.php:658
+msgid "Imported"
+msgstr ""
+
+#: includes/class-render.php:666
+msgid "Vehicle"
+msgstr ""
+
+#: includes/class-render.php:678
+msgid "The record was found but contains no displayable fields."
+msgstr ""
+
+#: includes/class-render.php:777 includes/class-render.php:778
+#: includes/lynbro-core/lynbro-core.php:808
+msgid "Active"
+msgstr ""
+
+#: includes/class-render.php:779
+msgid "Ceased"
+msgstr ""
+
+#: includes/class-render.php:780
+msgid "In bankruptcy"
+msgstr ""
+
+#: includes/class-render.php:781
+msgid "Dissolved after bankruptcy"
+msgstr ""
+
+#: includes/class-render.php:782
+msgid "Compulsorily dissolved"
+msgstr ""
+
+#: includes/class-render.php:783
+msgid "Under compulsory dissolution"
+msgstr ""
+
+#: includes/class-render.php:784
+msgid "Dissolved (by declaration)"
+msgstr ""
+
+#: includes/class-render.php:785
+msgid "In voluntary liquidation"
+msgstr ""
+
+#: includes/class-render.php:786
+msgid "Dissolved after voluntary liquidation"
+msgstr ""
+
+#: includes/class-render.php:787
+msgid "Dissolved after merger"
+msgstr ""
+
+#: includes/class-render.php:788
+msgid "Dissolved after demerger"
+msgstr ""
+
+#: includes/class-render.php:789
+msgid "Deleted"
+msgstr ""
+
+#: includes/class-render.php:825
+msgid "Company"
+msgstr ""
+
+#: includes/class-render.php:829
+msgid "CVR"
+msgstr ""
+
+#: includes/class-render.php:841
+msgid "Address"
+msgstr ""
+
+#: includes/class-render.php:845
+msgid "Advertising protection"
+msgstr ""
+
+#: includes/class-render.php:845
+msgid "Yes — this company has opted out of marketing contact"
+msgstr ""
+
+#: includes/class-render.php:862
+msgid "Details on Soge.dk"
+msgstr ""
+
+#: includes/class-render.php:940
+msgid "Search companies"
+msgstr ""
+
+#: includes/class-rest.php:203
+msgid "Too many lookups. Please wait a minute and try again."
+msgstr ""
+
+#: includes/class-rest.php:291
+msgid "Soge.dk is not reachable from this server right now."
+msgstr ""
+
+#: includes/class-rest.php:301
+msgid "Connected — your Soge.dk API key works."
+msgstr ""
+
+#: includes/class-widget.php:15
+msgid "Lynbro Soge Lookup"
+msgstr ""
+
+#: includes/class-widget.php:16
+msgid "Danish vehicle or company lookup form (Soge.dk)."
+msgstr ""
+
+#: includes/class-widget.php:52
+msgid "Title:"
+msgstr ""
+
+#: includes/class-widget.php:56
+msgid "Lookup type:"
+msgstr ""
+
+#: includes/class-widget.php:58
+msgid "Vehicle (plate / VIN)"
+msgstr ""
+
+#: includes/class-widget.php:59
+msgid "Company (CVR / name)"
+msgstr ""
+
+#: includes/class-woocommerce.php:151
+msgid "Enter your registration number to check fit"
+msgstr ""
+
+#: includes/class-woocommerce.php:152
+msgid "Check my car"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:310
+#: includes/lynbro-core/lynbro-core.php:311
+msgid "Our plugins"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:467
+msgid "Image Optimizer"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:468
+msgid ""
+"Convert to WebP and AVIF, right-size oversized images and lazy-load them — "
+"all on your own server."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:471
+msgid "AI Studio"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:472
+msgid ""
+"Write and illustrate posts with AI on your own OpenAI key — at cost, with no "
+"credits in between."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:475
+msgid "Analytics"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:476
+msgid ""
+"Self-hosted, cookieless analytics with funnels. Visitor data never leaves "
+"your database."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:479
+msgid "Tags"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:480
+msgid ""
+"GA4, Tag Manager, Google Ads, Meta Pixel and more without code — each tag "
+"waits for consent."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:483
+msgid "Forms"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:484
+msgid ""
+"Forms with entries saved for free and no cap, conditional logic checked "
+"server-side, and signed webhooks."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:487
+msgid "Verify"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:488
+msgid ""
+"Catch mistyped e-mail domains and bad phone numbers, and confirm them with a "
+"one-time code by e-mail or SMS."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:492
+msgid ""
+"Reliable purging for an nginx FastCGI cache and a Redis object cache, with "
+"every purge verified against the cache itself."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:495
+msgid "Translate"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:496
+msgid ""
+"Run your site in several languages, with machine translation on your own "
+"OpenAI key — nothing metered, nothing sold by the word."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:499
+msgid "Shield"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:500
+msgid ""
+"Security headers, HTTPS with HSTS, a small firewall against injection probes "
+"and the hardening switches every site needs."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:503
+msgid "Anti-Spam"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:504
+msgid ""
+"Spam checks that run on your own server. No account, no subscription, every "
+"block says why — and a held message is never lost."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:507
+msgid "Login Guard"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:508
+msgid ""
+"Move wp-login.php, limit failed sign-ins and add app-based two-factor — with "
+"three ways back in."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:511
+msgid "Cookie Consent"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:512
+msgid ""
+"A GDPR and ePrivacy banner with Consent Mode v2, an equally prominent Reject "
+"button and 35 languages."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:515
+msgid "Activity Log"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:516
+msgid ""
+"Who did what, when and from where — written down on your own server, "
+"searchable, exportable, and deleted on your schedule."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:519
+msgid "Data Retention"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:520
+msgid ""
+"Find where personal data actually sits in your database, then delete it on a "
+"schedule — with a dry run before every deletion."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:523
+msgid "Accessibility"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:524
+msgid ""
+"Scan every page against WCAG 2.2 AA and fix what can be fixed safely. No "
+"overlay, no page limit."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:527
+msgid "SEO"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:528
+msgid ""
+"Lean SEO with free LocalBusiness schema, sitemaps and social cards. Nothing "
+"phones home."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:531
+msgid "SMTP Mailer"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:532
+msgid ""
+"WordPress email through your own SMTP server — with an email log, resend, a "
+"backup connection and failure alerts."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:535
+msgid "Social Feed"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:536
+msgid ""
+"An Instagram feed on your site without a Meta token stored in WordPress."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:539
+msgid "Reviews Cache"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:540
+msgid "Show your Google reviews without putting an API key in WordPress."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:543
+msgid "Links"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:544
+msgid ""
+"Find broken links and manage redirects on your own server, with the reason "
+"for every verdict."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:547
+msgid "Danadresse Autofill"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:548
+msgid ""
+"Danish address autocomplete and validation for WooCommerce, WPForms, "
+"Gravity, Fluent, Formidable and EDD."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:552
+msgid ""
+"Look up Danish vehicles (DMR) and companies (CVR) by plate, VIN or CVR "
+"number."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:555
+msgid "CVR Checkout"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:556
+msgid ""
+"Danish B2B checkout for WooCommerce: CVR company autofill, CVR/EU-VAT (VIES) "
+"validation and an EAN/GLN field."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:559
+msgid "Danish Shipping"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:560
+msgid ""
+"Free pickup point selection for PostNord and GLS Denmark at the WooCommerce "
+"checkout, plus clean shipping methods."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:563
+msgid "API Auth"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:564
+msgid ""
+"JSON Web Tokens for the REST API that you can actually revoke, with scopes "
+"and a journal of refusals."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:775
+msgid "Lynbro plugins"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:776
+msgid ""
+"Generous, privacy-first WordPress plugins — built in Denmark. Free cores, no "
+"credits, your data stays on your site."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:783
+msgid "More from Lynbro"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:784
+msgid ""
+"The rest of the suite. What is already on this site is marked; nothing "
+"installs without you asking for it."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:810
+msgid "Installed"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:812
+msgid "On WordPress.org"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:814
+msgid "Coming soon"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:821
+msgid "Activate"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:823
+#: includes/lynbro-core/lynbro-core.php:1447
+msgid "Install now"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:826
+#: includes/lynbro-core/lynbro-core.php:1451
+msgid "View on WordPress.org"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:828
+#: includes/lynbro-core/lynbro-core.php:1453
+msgid "Learn more"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:837
+msgid "About Lynbro"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:838
+msgid ""
+"Lynbro builds genuinely free, privacy-first WordPress plugins with generous "
+"free cores — no credits, no paywalls on the essentials, your data on your "
+"own site. Made in Denmark."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:840
+msgid "Visit Lynbro"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:841
+msgid "Suggest a feature or report a bug"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:843
+msgid ""
+"Feedback opens our public roadmap on plugins.lynbro.dk in a new tab — "
+"nothing is sent from your site."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:869
+#, php-format
+msgid ""
+"Shared Lynbro components v%1$s, provided by %2$s (newest of %3$d versions on "
+"this site)."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:1334
+#, php-format
+msgid "Is %s doing its job?"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:1338
+msgid ""
+"You have used it for a couple of weeks now. If it works for you, a short "
+"review on WordPress.org helps other site owners find it — honest ones, "
+"critical ones included."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:1340
+msgid ""
+"You have used it for a couple of weeks now. If it works for you — or if "
+"something is missing — tell us on our public roadmap. That is how we decide "
+"what to build next."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:1345
+msgid "Write a review"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:1345
+#: includes/lynbro-core/lynbro-core.php:1347
+#: includes/lynbro-core/lynbro-core.php:1353
+#: includes/lynbro-core/lynbro-core.php:1451
+#: includes/lynbro-core/lynbro-core.php:1453
+msgid "(opens in a new tab)"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:1347
+msgid "Share feedback"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:1349
+msgid "Maybe later"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:1350
+msgid "Don't ask again"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:1353
+msgid "Something not working? Ask for help"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:1407
+msgid "WooCommerce is active"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:1408
+msgid "a form plugin is active"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:1409
+msgid "the site is set up for Denmark"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:1410
+msgid "comments are open"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:1411
+msgid "tracking tags are active"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:1412
+msgid "visitors can create accounts"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:1421
+msgid "Suggested because %l."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:1475
+#: includes/lynbro-core/lynbro-core.php:1506
+msgid "Suggested for this site"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:1476
+msgid "Hide suggestions"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:1478
+msgid ""
+"Other Lynbro plugins that fit what this site uses. Nothing is installed "
+"unless you click."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:1479
+msgid "All Lynbro plugins"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:1507
+msgid ""
+"Picked from what this site already uses — read on this site, nothing is sent "
+"anywhere."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:1627
+msgid ""
+"Export this plugin&#8217;s settings as a JSON backup, or reset them to "
+"defaults. 100% local — nothing leaves your site."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:1633
+msgid "Export settings (JSON)"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:1635
+msgid "Reset all settings to defaults?"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:1639
+msgid "Reset to defaults"
+msgstr ""
+
+#: lynbro-soge-lookup.php:161 lynbro-soge-lookup.php:191
+#: admin/editor-panel.js:60
+msgid "Searching…"
+msgstr ""
+
+#: lynbro-soge-lookup.php:162 lynbro-soge-lookup.php:192
+msgid "Lookup failed. Please try again."
+msgstr ""
+
+#: lynbro-soge-lookup.php:163 lynbro-soge-lookup.php:193
+msgid "Please enter a value first."
+msgstr ""
+
+#: lynbro-soge-lookup.php:194
+msgid "Vehicle found."
+msgstr ""
+
+#: lynbro-soge-lookup.php:195
+msgid "Company found."
+msgstr ""
+
+#: lynbro-soge-lookup.php:197
+#, php-format
+msgid "Your car: %s"
+msgstr ""
+
+#: lynbro-soge-lookup.php:199
+#, php-format
+msgid "%s — looks like a match"
+msgstr ""
+
+#: lynbro-soge-lookup.php:201
+#, php-format
+msgid "%s — this part may not fit your car"
+msgstr ""
+
+#: admin/editor-panel.js:56
+msgid "Enter a value first."
+msgstr ""
+
+#: admin/editor-panel.js:72 admin/editor-panel.js:103
+msgid "Lookup failed."
+msgstr ""
+
+#: admin/editor-panel.js:88
+msgid "Nothing to store."
+msgstr ""
+
+#: admin/editor-panel.js:95
+#, javascript-format
+msgid "Filled %d fields — remember to save."
+msgstr ""
+
+#: admin/editor-panel.js:113
+msgid "Cleared."
+msgstr ""
+
+#: admin/editor-panel.js:149
+msgid "Fetch vehicle"
+msgstr ""
+
+#: admin/editor-panel.js:150
+msgid "Fetch company"
+msgstr ""
+
+#: admin/editor-panel.js:153
+msgid "Clear"
+msgstr ""
+
+#: admin/editor-panel.js:183
+msgid ""
+"Nothing stored yet. After fetching, show any field with a block — bind it to "
+"this entry’s custom fields."
+msgstr ""
+
+#: admin/editor-panel.js:196
+msgid "Soge.dk data"
+msgstr ""
+
+#: blocks/company/edit.js:36
+msgid "Company lookup"
+msgstr ""
+
+#: blocks/company/edit.js:38
+msgid "Fixed company CVR (optional)"
+msgstr ""
+
+#: blocks/company/edit.js:44
+msgid "8-digit CVR number. Leave empty to show a visitor search form."
+msgstr ""
+
+#: blocks/prefill/edit.js:27
+msgid "CSS selector, e.g. #billing_company"
+msgstr ""
+
+#: blocks/prefill/edit.js:44
+msgid "— Apply a preset —"
+msgstr ""
+
+#: blocks/prefill/edit.js:76
+msgid "Prefill setup"
+msgstr ""
+
+#: blocks/prefill/edit.js:91
+msgid ""
+"Detects common form fields (WooCommerce billing, address fields) "
+"automatically. Turn off to fill only the selectors you set below."
+msgstr ""
+
+#: blocks/prefill/edit.js:94
+msgid "Field-mapping preset"
+msgstr ""
+
+#: blocks/prefill/edit.js:98
+msgid "Fills selectors for a known form; you can edit them below."
+msgstr ""
+
+#: blocks/prefill/edit.js:106
+msgid "Company fields → selectors"
+msgstr ""
+
+#: blocks/prefill/edit.js:115
+msgid "Vehicle fields → selectors"
+msgstr ""
+
+#: blocks/prefill/edit.js:128
+msgid "Soge.dk Form Prefill"
+msgstr ""
+
+#: blocks/prefill/edit.js:130
+msgid ""
+"Shows a plate/CVR lookup that fills the mapped fields on the front end. Set "
+"the target fields in the block sidebar."
+msgstr ""
+
+#: blocks/vehicle/edit.js:36
+msgid "Vehicle lookup"
+msgstr ""
+
+#: blocks/vehicle/edit.js:38
+msgid "Fixed vehicle (optional)"
+msgstr ""
+
+#: blocks/vehicle/edit.js:44
+msgid "Registration number or VIN. Leave empty to show a visitor search form."
+msgstr ""
+
+#: blocks/company/block.json
+msgctxt "block title"
+msgid "Soge.dk Company Lookup"
+msgstr ""
+
+#: blocks/company/block.json
+msgctxt "block description"
+msgid "Danish company lookup (CVR) via Soge.dk — a visitor search form or a fixed company card."
+msgstr ""
+
+#: blocks/company/block.json
+msgctxt "block keyword"
+msgid "company"
+msgstr ""
+
+#: blocks/company/block.json
+msgctxt "block keyword"
+msgid "cvr"
+msgstr ""
+
+#: blocks/company/block.json
+msgctxt "block keyword"
+msgid "virksomhed"
+msgstr ""
+
+#: blocks/company/block.json
+msgctxt "block keyword"
+msgid "soge"
+msgstr ""
+
+#: blocks/company/block.json
+msgctxt "block keyword"
+msgid "denmark"
+msgstr ""
+
+#: blocks/prefill/block.json
+msgctxt "block title"
+msgid "Soge.dk Form Prefill"
+msgstr ""
+
+#: blocks/prefill/block.json
+msgctxt "block description"
+msgid "Prefill any form (WooCommerce, Contact Form 7, WPForms, Elementor, booking…) from a Danish plate or CVR."
+msgstr ""
+
+#: blocks/prefill/block.json
+msgctxt "block keyword"
+msgid "dmr"
+msgstr ""
+
+#: blocks/prefill/block.json
+msgctxt "block keyword"
+msgid "nummerplade"
+msgstr ""
+
+#: blocks/prefill/block.json
+msgctxt "block keyword"
+msgid "prefill"
+msgstr ""
+
+#: blocks/prefill/block.json
+msgctxt "block keyword"
+msgid "autofill"
+msgstr ""
+
+#: blocks/vehicle/block.json
+msgctxt "block title"
+msgid "Soge.dk Vehicle Lookup"
+msgstr ""
+
+#: blocks/vehicle/block.json
+msgctxt "block description"
+msgid "Danish vehicle lookup (nummerplade/VIN) via Soge.dk — a visitor search form or a fixed vehicle card."
+msgstr ""
+
+#: blocks/vehicle/block.json
+msgctxt "block keyword"
+msgid "vehicle"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: lynbro-soge-lookup.php
+msgid "https://soge.dk"
+msgstr ""
+
+#. Description of the plugin
+#: lynbro-soge-lookup.php
+msgid "Put Danish vehicle (nummerplade/VIN, DMR) and company (CVR) data on your site via the official Soge.dk API — and prefill any form, booking or checkout from a plate or CVR. Shortcodes, blocks, a widget and form-prefill integrations."
+msgstr ""
+
+#. Author URI of the plugin
+#: lynbro-soge-lookup.php
+msgid "https://lynbro.dk"
+msgstr ""

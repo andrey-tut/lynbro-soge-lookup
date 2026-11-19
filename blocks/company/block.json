@@ -1,0 +1,22 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "soge-lookup/company",
+  "title": "Soge.dk Company Lookup",
+  "category": "widgets",
+  "icon": "building",
+  "description": "Danish company lookup (CVR) via Soge.dk — a visitor search form or a fixed company card.",
+  "keywords": ["company", "cvr", "virksomhed", "soge", "denmark"],
+  "version": "0.1.0",
+  "textdomain": "lynbro-soge-lookup",
+  "attributes": {
+    "cvr": { "type": "string", "default": "" }
+  },
+  "supports": {
+    "html": false,
+    "align": ["wide"]
+  },
+  "editorScript": "file:./edit.js",
+  "style": "soge-lookup",
+  "render": "file:./render.php"
+}

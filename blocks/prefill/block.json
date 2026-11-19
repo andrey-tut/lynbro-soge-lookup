@@ -1,0 +1,26 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/block.json",
+    "apiVersion": 3,
+    "name": "soge-lookup/prefill",
+    "title": "Soge.dk Form Prefill",
+    "category": "widgets",
+    "icon": "forms",
+    "description": "Prefill any form (WooCommerce, Contact Form 7, WPForms, Elementor, booking…) from a Danish plate or CVR.",
+    "keywords": ["cvr", "dmr", "nummerplade", "prefill", "denmark", "autofill"],
+    "version": "0.1.0",
+    "textdomain": "lynbro-soge-lookup",
+    "attributes": {
+        "fields": { "type": "string", "default": "both" },
+        "auto": { "type": "boolean", "default": true },
+        "vehicleMap": { "type": "object", "default": {} },
+        "companyMap": { "type": "object", "default": {} },
+        "vehicleLabel": { "type": "string", "default": "" },
+        "companyLabel": { "type": "string", "default": "" },
+        "vehicleButton": { "type": "string", "default": "" },
+        "companyButton": { "type": "string", "default": "" }
+    },
+    "supports": { "html": false, "align": ["wide"] },
+    "editorScript": "file:./edit.js",
+    "style": "soge-lookup-integrations",
+    "render": "file:./render.php"
+}
