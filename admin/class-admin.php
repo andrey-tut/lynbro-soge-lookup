@@ -425,9 +425,6 @@ class Soge_Lookup_Admin {
 	 * anything broken — with the detail one click away in its own tab.
 	 */
 	private function render_dashboard_tab() {
-		if ( function_exists( 'soge_lookup_review_panel' ) ) {
-			soge_lookup_review_panel();
-		}
 		$settings = soge_lookup_settings();
 		$has_key  = '' !== $settings['api_key'];
 		$stats    = get_option( SOGE_LOOKUP_OPT_STATS, array() );

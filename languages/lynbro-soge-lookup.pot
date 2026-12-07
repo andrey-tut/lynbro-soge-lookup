@@ -1,14 +1,14 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
-# This file is distributed under the same license as the lynbro-soge-lookup 0.5.9 package.
+# This file is distributed under the same license as the lynbro-soge-lookup 0.5.10 package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 #
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: lynbro-soge-lookup 0.5.9\n"
+"Project-Id-Version: lynbro-soge-lookup 0.5.10\n"
 "Report-Msgid-Bugs-To: https://soge.dk\n"
-"POT-Creation-Date: 2026-11-11 16:33+0100\n"
+"POT-Creation-Date: 2026-12-07 04:32+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -125,15 +125,15 @@ msgstr ""
 msgid "Nothing logged — every call so far has succeeded."
 msgstr ""
 
-#: admin/class-admin-tabs.php:192 admin/class-admin.php:487
+#: admin/class-admin-tabs.php:192 admin/class-admin.php:484
 msgid "Time"
 msgstr ""
 
-#: admin/class-admin-tabs.php:193 admin/class-admin.php:488
+#: admin/class-admin-tabs.php:193 admin/class-admin.php:485
 msgid "Endpoint"
 msgstr ""
 
-#: admin/class-admin-tabs.php:194 admin/class-admin.php:489
+#: admin/class-admin-tabs.php:194 admin/class-admin.php:486
 #: includes/class-meta.php:44 includes/class-render.php:127
 #: includes/class-render.php:832
 msgid "Status"
@@ -292,7 +292,7 @@ msgstr ""
 msgid "Category"
 msgstr ""
 
-#: admin/class-admin-tabs.php:455 admin/class-admin.php:490
+#: admin/class-admin-tabs.php:455 admin/class-admin.php:487
 msgid "Message"
 msgstr ""
 
@@ -414,7 +414,7 @@ msgid "Soge Lookup — CVR & DMR"
 msgstr ""
 
 #: admin/class-admin.php:31 includes/class-elementor.php:34
-#: includes/lynbro-core/lynbro-core.php:551
+#: includes/lynbro-core/lynbro-core.php:567
 msgid "Soge Lookup"
 msgstr ""
 
@@ -454,7 +454,7 @@ msgstr ""
 msgid "Usage"
 msgstr ""
 
-#: admin/class-admin.php:180 includes/lynbro-core/lynbro-core.php:1626
+#: admin/class-admin.php:180 includes/lynbro-core/lynbro-core.php:1642
 msgid "Tools"
 msgstr ""
 
@@ -466,12 +466,12 @@ msgstr ""
 msgid "About"
 msgstr ""
 
-#: admin/class-admin.php:201 admin/class-admin.php:652
-#: admin/class-admin.php:666 admin/class-admin.php:680
-#: includes/class-onboarding.php:126 includes/lynbro-core/lynbro-core.php:764
-#: includes/lynbro-core/lynbro-core.php:1534
-#: includes/lynbro-core/lynbro-core.php:1739
-#: includes/lynbro-core/lynbro-core.php:1765
+#: admin/class-admin.php:201 admin/class-admin.php:649
+#: admin/class-admin.php:663 admin/class-admin.php:677
+#: includes/class-onboarding.php:91 includes/lynbro-core/lynbro-core.php:780
+#: includes/lynbro-core/lynbro-core.php:1550
+#: includes/lynbro-core/lynbro-core.php:1755
+#: includes/lynbro-core/lynbro-core.php:1781
 msgid "Insufficient permissions."
 msgstr ""
 
@@ -622,198 +622,198 @@ msgstr ""
 msgid "Shortcode example:"
 msgstr ""
 
-#: admin/class-admin.php:443
+#: admin/class-admin.php:440
 msgid "Connection"
 msgstr ""
 
-#: admin/class-admin.php:445
+#: admin/class-admin.php:442
 msgid "An API key is saved (stored encrypted)."
 msgstr ""
 
-#: admin/class-admin.php:447
+#: admin/class-admin.php:444
 msgid "Test connection"
 msgstr ""
 
-#: admin/class-admin.php:451
+#: admin/class-admin.php:448
 msgid ""
 "No API key yet. Get a free key on Soge.dk (no card required), then paste it "
 "under Settings."
 msgstr ""
 
-#: admin/class-admin.php:453
+#: admin/class-admin.php:450
 msgid "Get a free API key"
 msgstr ""
 
-#: admin/class-admin.php:454
+#: admin/class-admin.php:451
 msgid "Open Settings"
 msgstr ""
 
-#: admin/class-admin.php:460
+#: admin/class-admin.php:457
 msgid "At a glance"
 msgstr ""
 
-#: admin/class-admin.php:465
+#: admin/class-admin.php:462
 #, php-format
 msgid "API requests made: %1$s · served from cache: %2$s"
 msgstr ""
 
-#: admin/class-admin.php:471
+#: admin/class-admin.php:468
 msgid "Cached answers do not count against your Soge.dk monthly quota."
 msgstr ""
 
-#: admin/class-admin.php:473
+#: admin/class-admin.php:470
 msgid "See statistics"
 msgstr ""
 
-#: admin/class-admin.php:474
+#: admin/class-admin.php:471
 msgid "Shortcodes & blocks"
 msgstr ""
 
-#: admin/class-admin.php:475
+#: admin/class-admin.php:472
 msgid "Form prefill"
 msgstr ""
 
-#: admin/class-admin.php:480
+#: admin/class-admin.php:477
 msgid "Recent errors"
 msgstr ""
 
-#: admin/class-admin.php:482
+#: admin/class-admin.php:479
 msgid "No errors logged. 🎉"
 msgstr ""
 
-#: admin/class-admin.php:504
+#: admin/class-admin.php:501
 msgid "Open the full log"
 msgstr ""
 
-#: admin/class-admin.php:521
+#: admin/class-admin.php:518
 msgid "Soge.dk API"
 msgstr ""
 
-#: admin/class-admin.php:524
+#: admin/class-admin.php:521
 msgid "API key"
 msgstr ""
 
-#: admin/class-admin.php:528
+#: admin/class-admin.php:525
 msgid "•••••••• (saved)"
 msgstr ""
 
-#: admin/class-admin.php:528
+#: admin/class-admin.php:525
 msgid "Paste your key"
 msgstr ""
 
-#: admin/class-admin.php:530
+#: admin/class-admin.php:527
 msgid ""
 "Stored encrypted, used only server-side. Leave empty to keep the saved key; "
 "enter \"-\" to remove it."
 msgstr ""
 
-#: admin/class-admin.php:531
+#: admin/class-admin.php:528
 msgid "Get a free key"
 msgstr ""
 
-#: admin/class-admin.php:536
+#: admin/class-admin.php:533
 msgid "Cache lifetime (hours)"
 msgstr ""
 
-#: admin/class-admin.php:540
+#: admin/class-admin.php:537
 msgid "Default: 24"
 msgstr ""
 
-#: admin/class-admin.php:541
+#: admin/class-admin.php:538
 msgid ""
 "1–48. Soge.dk terms allow caching for up to 48 hours; registry data updates "
 "weekly. A longer cache saves your monthly quota."
 msgstr ""
 
-#: admin/class-admin.php:545
+#: admin/class-admin.php:542
 msgid "Visitor rate limit (per minute)"
 msgstr ""
 
-#: admin/class-admin.php:549
+#: admin/class-admin.php:546
 msgid "Default: 10"
 msgstr ""
 
-#: admin/class-admin.php:550
+#: admin/class-admin.php:547
 msgid ""
 "Maximum lookups per visitor IP per minute on the public search forms. "
 "Protects your Soge.dk quota. Only a salted hash of the IP is stored."
 msgstr ""
 
-#: admin/class-admin.php:557
+#: admin/class-admin.php:554
 msgid "Display"
 msgstr ""
 
-#: admin/class-admin.php:560
+#: admin/class-admin.php:557
 msgid "Report links"
 msgstr ""
 
-#: admin/class-admin.php:564
+#: admin/class-admin.php:561
 msgid "Show a \"View the full report on Soge.dk\" link under result cards"
 msgstr ""
 
-#: admin/class-admin.php:569
+#: admin/class-admin.php:566
 msgid "Plan-dependent data"
 msgstr ""
 
-#: admin/class-admin.php:573
+#: admin/class-admin.php:570
 msgid ""
 "Request extended data (inspection history, insurance, recalls) when your "
 "Soge.dk plan includes it"
 msgstr ""
 
-#: admin/class-admin.php:575
+#: admin/class-admin.php:572
 msgid ""
 "If your plan does not include an endpoint, the section is simply skipped."
 msgstr ""
 
-#: admin/class-admin.php:591
+#: admin/class-admin.php:588
 msgid "Shortcodes"
 msgstr ""
 
-#: admin/class-admin.php:596
+#: admin/class-admin.php:593
 msgid "Vehicle search form (visitors enter a plate or VIN)."
 msgstr ""
 
-#: admin/class-admin.php:600
+#: admin/class-admin.php:597
 msgid "Fixed vehicle card rendered into the page (SEO-indexable)."
 msgstr ""
 
-#: admin/class-admin.php:604
+#: admin/class-admin.php:601
 msgid "Company search form (CVR number or name)."
 msgstr ""
 
-#: admin/class-admin.php:608
+#: admin/class-admin.php:605
 msgid "Fixed company card — e.g. your own company details."
 msgstr ""
 
-#: admin/class-admin.php:614
+#: admin/class-admin.php:611
 msgid "Blocks & widget"
 msgstr ""
 
-#: admin/class-admin.php:615
+#: admin/class-admin.php:612
 msgid ""
 "In the block editor, add \"Soge.dk Vehicle Lookup\" or \"Soge.dk Company "
 "Lookup\". Classic themes can use the \"Lynbro Soge Lookup\" widget under "
 "Appearance → Widgets."
 msgstr ""
 
-#: admin/class-admin.php:616
+#: admin/class-admin.php:613
 msgid ""
 "All lookups run through your own site (REST proxy) — the API key never "
 "reaches visitors' browsers. Results are cached to spare your monthly quota."
 msgstr ""
 
-#: admin/class-admin.php:637 includes/lynbro-core/lynbro-core.php:491
+#: admin/class-admin.php:634 includes/lynbro-core/lynbro-core.php:491
 msgid "Cache"
 msgstr ""
 
-#: admin/class-admin.php:638
+#: admin/class-admin.php:635
 msgid ""
 "Cached Soge.dk answers are stored as transients and expire on their own. "
 "Flush them to force fresh data on the next lookup."
 msgstr ""
 
-#: admin/class-admin.php:639
+#: admin/class-admin.php:636
 msgid "Flush lookup cache"
 msgstr ""
 
@@ -1057,65 +1057,46 @@ msgstr ""
 msgid "Soge.dk vehicle & company"
 msgstr ""
 
-#: includes/class-onboarding.php:25
+#: includes/class-onboarding.php:24
 msgid "Feedback on this plugin"
 msgstr ""
 
-#: includes/class-onboarding.php:26
+#: includes/class-onboarding.php:25
 msgid "Missing registry data or field"
 msgstr ""
 
-#: includes/class-onboarding.php:27
+#: includes/class-onboarding.php:26
 msgid "Support for another plugin or form"
 msgstr ""
 
-#: includes/class-onboarding.php:28
+#: includes/class-onboarding.php:27
 msgid "Translation correction"
 msgstr ""
 
-#: includes/class-onboarding.php:29
+#: includes/class-onboarding.php:28
 msgid "Report a bug"
 msgstr ""
 
-#: includes/class-onboarding.php:66
-msgid ""
-"Has Lynbro Soge Lookup been useful on your site? A short, honest review "
-"helps other Danish site owners find it — and tells us what to build next. "
-"Only if you have a minute."
-msgstr ""
-
-#: includes/class-onboarding.php:70
-msgid "★ Write a review"
-msgstr ""
-
-#: includes/class-onboarding.php:73
-msgid "Tell us privately instead"
-msgstr ""
-
-#: includes/class-onboarding.php:76
-msgid "No thanks, don’t ask again"
-msgstr ""
-
-#: includes/class-onboarding.php:115
+#: includes/class-onboarding.php:80
 #, php-format
 msgid ""
 "Enjoying Lynbro Soge Lookup? Rate it %s on WordPress.org — it genuinely "
 "helps."
 msgstr ""
 
-#: includes/class-onboarding.php:116
+#: includes/class-onboarding.php:81
 msgid "Rate this plugin five stars on WordPress.org"
 msgstr ""
 
-#: includes/class-onboarding.php:199
+#: includes/class-onboarding.php:164
 msgid "Thank you — your message reached us."
 msgstr ""
 
-#: includes/class-onboarding.php:200
+#: includes/class-onboarding.php:165
 msgid "Please write a message before sending."
 msgstr ""
 
-#: includes/class-onboarding.php:201
+#: includes/class-onboarding.php:166
 msgid ""
 "The message could not be sent. Please try again later, or use the support "
 "forum."
@@ -1320,7 +1301,7 @@ msgid "The record was found but contains no displayable fields."
 msgstr ""
 
 #: includes/class-render.php:777 includes/class-render.php:778
-#: includes/lynbro-core/lynbro-core.php:808
+#: includes/lynbro-core/lynbro-core.php:824
 msgid "Active"
 msgstr ""
 
@@ -1512,376 +1493,416 @@ msgid ""
 msgstr ""
 
 #: includes/lynbro-core/lynbro-core.php:495
-msgid "Translate"
+msgid "Booking"
 msgstr ""
 
 #: includes/lynbro-core/lynbro-core.php:496
+msgid ""
+"Appointment booking for one business on your own server: services, staff, "
+"schedules, reminders and a one-click move from Amelia."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:499
+msgid "Translate"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:500
 msgid ""
 "Run your site in several languages, with machine translation on your own "
 "OpenAI key — nothing metered, nothing sold by the word."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:499
+#: includes/lynbro-core/lynbro-core.php:503
+msgid "Contact Buttons"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:504
+msgid ""
+"WhatsApp, Messenger, phone and live chat in one fast button — chat scripts "
+"load only when a visitor asks."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:507
 msgid "Shield"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:500
+#: includes/lynbro-core/lynbro-core.php:508
 msgid ""
 "Security headers, HTTPS with HSTS, a small firewall against injection probes "
 "and the hardening switches every site needs."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:503
+#: includes/lynbro-core/lynbro-core.php:511
 msgid "Anti-Spam"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:504
+#: includes/lynbro-core/lynbro-core.php:512
 msgid ""
 "Spam checks that run on your own server. No account, no subscription, every "
 "block says why — and a held message is never lost."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:507
+#: includes/lynbro-core/lynbro-core.php:515
 msgid "Login Guard"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:508
+#: includes/lynbro-core/lynbro-core.php:516
 msgid ""
 "Move wp-login.php, limit failed sign-ins and add app-based two-factor — with "
 "three ways back in."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:511
+#: includes/lynbro-core/lynbro-core.php:519
 msgid "Cookie Consent"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:512
+#: includes/lynbro-core/lynbro-core.php:520
 msgid ""
 "A GDPR and ePrivacy banner with Consent Mode v2, an equally prominent Reject "
 "button and 35 languages."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:515
+#: includes/lynbro-core/lynbro-core.php:523
 msgid "Activity Log"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:516
+#: includes/lynbro-core/lynbro-core.php:524
 msgid ""
 "Who did what, when and from where — written down on your own server, "
 "searchable, exportable, and deleted on your schedule."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:519
+#: includes/lynbro-core/lynbro-core.php:527
 msgid "Data Retention"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:520
+#: includes/lynbro-core/lynbro-core.php:528
 msgid ""
 "Find where personal data actually sits in your database, then delete it on a "
 "schedule — with a dry run before every deletion."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:523
+#: includes/lynbro-core/lynbro-core.php:531
 msgid "Accessibility"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:524
+#: includes/lynbro-core/lynbro-core.php:532
 msgid ""
 "Scan every page against WCAG 2.2 AA and fix what can be fixed safely. No "
 "overlay, no page limit."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:527
+#: includes/lynbro-core/lynbro-core.php:535
+msgid "Site Check"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:536
+msgid ""
+"A free website check for your visitors: HTTPS, headers, cookies before "
+"consent, accessibility, SPF/DKIM/DMARC — report on screen."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:539
 msgid "SEO"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:528
+#: includes/lynbro-core/lynbro-core.php:540
 msgid ""
 "Lean SEO with free LocalBusiness schema, sitemaps and social cards. Nothing "
 "phones home."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:531
+#: includes/lynbro-core/lynbro-core.php:543
 msgid "SMTP Mailer"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:532
+#: includes/lynbro-core/lynbro-core.php:544
 msgid ""
 "WordPress email through your own SMTP server — with an email log, resend, a "
 "backup connection and failure alerts."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:535
+#: includes/lynbro-core/lynbro-core.php:547
+msgid "Newsletter"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:548
+msgid ""
+"Self-hosted newsletters with safe sending: consent records, a test after the "
+"last edit and approval by typing the exact recipient count."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:551
 msgid "Social Feed"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:536
+#: includes/lynbro-core/lynbro-core.php:552
 msgid ""
 "An Instagram feed on your site without a Meta token stored in WordPress."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:539
+#: includes/lynbro-core/lynbro-core.php:555
 msgid "Reviews Cache"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:540
+#: includes/lynbro-core/lynbro-core.php:556
 msgid "Show your Google reviews without putting an API key in WordPress."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:543
+#: includes/lynbro-core/lynbro-core.php:559
 msgid "Links"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:544
+#: includes/lynbro-core/lynbro-core.php:560
 msgid ""
 "Find broken links and manage redirects on your own server, with the reason "
 "for every verdict."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:547
+#: includes/lynbro-core/lynbro-core.php:563
 msgid "Danadresse Autofill"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:548
+#: includes/lynbro-core/lynbro-core.php:564
 msgid ""
 "Danish address autocomplete and validation for WooCommerce, WPForms, "
 "Gravity, Fluent, Formidable and EDD."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:552
+#: includes/lynbro-core/lynbro-core.php:568
 msgid ""
 "Look up Danish vehicles (DMR) and companies (CVR) by plate, VIN or CVR "
 "number."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:555
+#: includes/lynbro-core/lynbro-core.php:571
 msgid "CVR Checkout"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:556
+#: includes/lynbro-core/lynbro-core.php:572
 msgid ""
 "Danish B2B checkout for WooCommerce: CVR company autofill, CVR/EU-VAT (VIES) "
 "validation and an EAN/GLN field."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:559
+#: includes/lynbro-core/lynbro-core.php:575
 msgid "Danish Shipping"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:560
+#: includes/lynbro-core/lynbro-core.php:576
 msgid ""
 "Free pickup point selection for PostNord and GLS Denmark at the WooCommerce "
 "checkout, plus clean shipping methods."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:563
+#: includes/lynbro-core/lynbro-core.php:579
 msgid "API Auth"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:564
+#: includes/lynbro-core/lynbro-core.php:580
 msgid ""
 "JSON Web Tokens for the REST API that you can actually revoke, with scopes "
 "and a journal of refusals."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:775
+#: includes/lynbro-core/lynbro-core.php:791
 msgid "Lynbro plugins"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:776
+#: includes/lynbro-core/lynbro-core.php:792
 msgid ""
 "Generous, privacy-first WordPress plugins — built in Denmark. Free cores, no "
 "credits, your data stays on your site."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:783
+#: includes/lynbro-core/lynbro-core.php:799
 msgid "More from Lynbro"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:784
+#: includes/lynbro-core/lynbro-core.php:800
 msgid ""
 "The rest of the suite. What is already on this site is marked; nothing "
 "installs without you asking for it."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:810
+#: includes/lynbro-core/lynbro-core.php:826
 msgid "Installed"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:812
+#: includes/lynbro-core/lynbro-core.php:828
 msgid "On WordPress.org"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:814
+#: includes/lynbro-core/lynbro-core.php:830
 msgid "Coming soon"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:821
+#: includes/lynbro-core/lynbro-core.php:837
 msgid "Activate"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:823
-#: includes/lynbro-core/lynbro-core.php:1447
+#: includes/lynbro-core/lynbro-core.php:839
+#: includes/lynbro-core/lynbro-core.php:1463
 msgid "Install now"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:826
-#: includes/lynbro-core/lynbro-core.php:1451
+#: includes/lynbro-core/lynbro-core.php:842
+#: includes/lynbro-core/lynbro-core.php:1467
 msgid "View on WordPress.org"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:828
-#: includes/lynbro-core/lynbro-core.php:1453
+#: includes/lynbro-core/lynbro-core.php:844
+#: includes/lynbro-core/lynbro-core.php:1469
 msgid "Learn more"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:837
+#: includes/lynbro-core/lynbro-core.php:853
 msgid "About Lynbro"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:838
+#: includes/lynbro-core/lynbro-core.php:854
 msgid ""
 "Lynbro builds genuinely free, privacy-first WordPress plugins with generous "
 "free cores — no credits, no paywalls on the essentials, your data on your "
 "own site. Made in Denmark."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:840
+#: includes/lynbro-core/lynbro-core.php:856
 msgid "Visit Lynbro"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:841
+#: includes/lynbro-core/lynbro-core.php:857
 msgid "Suggest a feature or report a bug"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:843
+#: includes/lynbro-core/lynbro-core.php:859
 msgid ""
 "Feedback opens our public roadmap on plugins.lynbro.dk in a new tab — "
 "nothing is sent from your site."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:869
+#: includes/lynbro-core/lynbro-core.php:885
 #, php-format
 msgid ""
 "Shared Lynbro components v%1$s, provided by %2$s (newest of %3$d versions on "
 "this site)."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:1334
+#: includes/lynbro-core/lynbro-core.php:1350
 #, php-format
 msgid "Is %s doing its job?"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:1338
+#: includes/lynbro-core/lynbro-core.php:1354
 msgid ""
 "You have used it for a couple of weeks now. If it works for you, a short "
 "review on WordPress.org helps other site owners find it — honest ones, "
 "critical ones included."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:1340
+#: includes/lynbro-core/lynbro-core.php:1356
 msgid ""
 "You have used it for a couple of weeks now. If it works for you — or if "
 "something is missing — tell us on our public roadmap. That is how we decide "
 "what to build next."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:1345
+#: includes/lynbro-core/lynbro-core.php:1361
 msgid "Write a review"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:1345
-#: includes/lynbro-core/lynbro-core.php:1347
-#: includes/lynbro-core/lynbro-core.php:1353
-#: includes/lynbro-core/lynbro-core.php:1451
-#: includes/lynbro-core/lynbro-core.php:1453
+#: includes/lynbro-core/lynbro-core.php:1361
+#: includes/lynbro-core/lynbro-core.php:1363
+#: includes/lynbro-core/lynbro-core.php:1369
+#: includes/lynbro-core/lynbro-core.php:1467
+#: includes/lynbro-core/lynbro-core.php:1469
 msgid "(opens in a new tab)"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:1347
+#: includes/lynbro-core/lynbro-core.php:1363
 msgid "Share feedback"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:1349
+#: includes/lynbro-core/lynbro-core.php:1365
 msgid "Maybe later"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:1350
+#: includes/lynbro-core/lynbro-core.php:1366
 msgid "Don't ask again"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:1353
+#: includes/lynbro-core/lynbro-core.php:1369
 msgid "Something not working? Ask for help"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:1407
+#: includes/lynbro-core/lynbro-core.php:1423
 msgid "WooCommerce is active"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:1408
+#: includes/lynbro-core/lynbro-core.php:1424
 msgid "a form plugin is active"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:1409
+#: includes/lynbro-core/lynbro-core.php:1425
 msgid "the site is set up for Denmark"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:1410
+#: includes/lynbro-core/lynbro-core.php:1426
 msgid "comments are open"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:1411
+#: includes/lynbro-core/lynbro-core.php:1427
 msgid "tracking tags are active"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:1412
+#: includes/lynbro-core/lynbro-core.php:1428
 msgid "visitors can create accounts"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:1421
+#: includes/lynbro-core/lynbro-core.php:1437
 msgid "Suggested because %l."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:1475
-#: includes/lynbro-core/lynbro-core.php:1506
+#: includes/lynbro-core/lynbro-core.php:1491
+#: includes/lynbro-core/lynbro-core.php:1522
 msgid "Suggested for this site"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:1476
+#: includes/lynbro-core/lynbro-core.php:1492
 msgid "Hide suggestions"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:1478
+#: includes/lynbro-core/lynbro-core.php:1494
 msgid ""
 "Other Lynbro plugins that fit what this site uses. Nothing is installed "
 "unless you click."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:1479
+#: includes/lynbro-core/lynbro-core.php:1495
 msgid "All Lynbro plugins"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:1507
+#: includes/lynbro-core/lynbro-core.php:1523
 msgid ""
 "Picked from what this site already uses — read on this site, nothing is sent "
 "anywhere."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:1627
+#: includes/lynbro-core/lynbro-core.php:1643
 msgid ""
 "Export this plugin&#8217;s settings as a JSON backup, or reset them to "
 "defaults. 100% local — nothing leaves your site."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:1633
+#: includes/lynbro-core/lynbro-core.php:1649
 msgid "Export settings (JSON)"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:1635
+#: includes/lynbro-core/lynbro-core.php:1651
 msgid "Reset all settings to defaults?"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:1639
+#: includes/lynbro-core/lynbro-core.php:1655
 msgid "Reset to defaults"
 msgstr ""
 

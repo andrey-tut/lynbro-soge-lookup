@@ -3,7 +3,7 @@
  * Plugin Name:       Lynbro Soge Lookup
  * Plugin URI:        https://soge.dk
  * Description:       Put Danish vehicle (nummerplade/VIN, DMR) and company (CVR) data on your site via the official Soge.dk API — and prefill any form, booking or checkout from a plate or CVR. Shortcodes, blocks, a widget and form-prefill integrations.
- * Version:           0.5.9
+ * Version:           0.5.10
  * Requires at least: 6.5
  * Requires PHP:      7.4
  * Author:            Lynbro
@@ -18,7 +18,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'SOGE_LOOKUP_VERSION', '0.5.9' );
+define( 'SOGE_LOOKUP_VERSION', '0.5.10' );
 define( 'SOGE_LOOKUP_FILE', __FILE__ );
 define( 'SOGE_LOOKUP_DIR', plugin_dir_path( __FILE__ ) );
 define( 'SOGE_LOOKUP_URL', plugin_dir_url( __FILE__ ) );

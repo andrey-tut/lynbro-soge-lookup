@@ -4,7 +4,7 @@ Tags: cvr, nummerplade, dmr, virksomhed, danmark
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 0.5.9
+Stable tag: 0.5.10
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -158,6 +158,9 @@ Danish, Ukrainian and Russian are checked by a speaker. Every other language beg
 
 == Changelog ==
 
+= 0.5.10 =
+* One review request only: the plugin's own review notice is gone, so only the shared Lynbro prompt can ask, and a "don't show again" given to the old notice is kept.
+
 = 0.5.9 =
 * Readme: External Services now names the one WordPress.org request the shared "Our plugins" screen makes — what is sent, when, and the WordPress.org terms and privacy policy.
 * The plugin names and descriptions on "Our plugins" and in the suggestions are translatable.
@@ -165,7 +168,7 @@ Danish, Ukrainian and Russian are checked by a speaker. Every other language beg
 
 = 0.5.8 =
 * Shared Lynbro admin 1.1.0: after two weeks of use and a first success (for example settings saved), this plugin's own screen asks once, politely and without stars, whether it is doing its job. Answers are per user: "Maybe later" or "Don't ask again", and only one Lynbro plugin asks in any 30 days.
-* A small "Suggested for this site" block under the plugin's main screen lists Lynbro plugins that fit what the site already uses (WooCommerce, forms, a Danish setup …), with the reason. It can be hidden; nothing installs on its own and nothing is sent anywhere.
+* A small "Suggested for this site" block under the plugin's main screen lists Lynbro plugins that fit what the site already uses (WooCommerce, forms, a Danish setup …), with the reason. It can be hidden; nothing installs on its own, and the block makes no request of its own.
 * Tab labels on Lynbro screens meet WCAG AA contrast.
 * Lynbro admin screens now read the plugin's bundled translations (languages/) when WordPress has no language pack for it, so a Danish admin sees Danish instead of English.
 

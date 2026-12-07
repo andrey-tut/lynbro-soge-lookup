@@ -22,7 +22,7 @@
 defined( 'ABSPATH' ) || exit;
 
 if ( ! defined( 'LYNBRO_CORE_VERSION' ) ) {
-	define( 'LYNBRO_CORE_VERSION', '1.1.2' );
+	define( 'LYNBRO_CORE_VERSION', '1.1.3' );
 }
 
 if ( ! function_exists( 'lynbro_core_file_version' ) ) {
@@ -491,9 +491,17 @@ if ( ! function_exists( 'lynbro_core_suite_strings' ) ) {
 				'name'    => __( 'Cache', 'lynbro-soge-lookup' ),
 				'tagline' => __( 'Reliable purging for an nginx FastCGI cache and a Redis object cache, with every purge verified against the cache itself.', 'lynbro-soge-lookup' ),
 			),
+			'lynbro-booking' => array(
+				'name'    => __( 'Booking', 'lynbro-soge-lookup' ),
+				'tagline' => __( 'Appointment booking for one business on your own server: services, staff, schedules, reminders and a one-click move from Amelia.', 'lynbro-soge-lookup' ),
+			),
 			'lynbro-translate' => array(
 				'name'    => __( 'Translate', 'lynbro-soge-lookup' ),
 				'tagline' => __( 'Run your site in several languages, with machine translation on your own OpenAI key — nothing metered, nothing sold by the word.', 'lynbro-soge-lookup' ),
+			),
+			'lynbro-floating-buttons' => array(
+				'name'    => __( 'Contact Buttons', 'lynbro-soge-lookup' ),
+				'tagline' => __( 'WhatsApp, Messenger, phone and live chat in one fast button — chat scripts load only when a visitor asks.', 'lynbro-soge-lookup' ),
 			),
 			'lynbro-shield' => array(
 				'name'    => __( 'Shield', 'lynbro-soge-lookup' ),
@@ -523,13 +531,21 @@ if ( ! function_exists( 'lynbro_core_suite_strings' ) ) {
 				'name'    => __( 'Accessibility', 'lynbro-soge-lookup' ),
 				'tagline' => __( 'Scan every page against WCAG 2.2 AA and fix what can be fixed safely. No overlay, no page limit.', 'lynbro-soge-lookup' ),
 			),
-			'lynbro-seo' => array(
+			'lynbro-site-check' => array(
+				'name'    => __( 'Site Check', 'lynbro-soge-lookup' ),
+				'tagline' => __( 'A free website check for your visitors: HTTPS, headers, cookies before consent, accessibility, SPF/DKIM/DMARC — report on screen.', 'lynbro-soge-lookup' ),
+			),
+			'lynbro-seo-schema' => array(
 				'name'    => __( 'SEO', 'lynbro-soge-lookup' ),
 				'tagline' => __( 'Lean SEO with free LocalBusiness schema, sitemaps and social cards. Nothing phones home.', 'lynbro-soge-lookup' ),
 			),
 			'lynbro-smtp-mailer' => array(
 				'name'    => __( 'SMTP Mailer', 'lynbro-soge-lookup' ),
 				'tagline' => __( 'WordPress email through your own SMTP server — with an email log, resend, a backup connection and failure alerts.', 'lynbro-soge-lookup' ),
+			),
+			'lynbro-newsletter' => array(
+				'name'    => __( 'Newsletter', 'lynbro-soge-lookup' ),
+				'tagline' => __( 'Self-hosted newsletters with safe sending: consent records, a test after the last edit and approval by typing the exact recipient count.', 'lynbro-soge-lookup' ),
 			),
 			'lynbro-social-feed' => array(
 				'name'    => __( 'Social Feed', 'lynbro-soge-lookup' ),

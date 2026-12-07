@@ -3,9 +3,8 @@
  * Onboarding, feedback and the one review request.
  *
  * Deliberately quiet: a Settings link on the plugin row, one redirect to the
- * settings screen the first time the plugin is activated on its own, and a
- * single dismissible review notice after two weeks of actual use — shown on our
- * own screen only, never following the site owner around the admin.
+ * settings screen the first time the plugin is activated on its own. The one
+ * review request comes from the shared Lynbro core, on this plugin's own screen.
  *
  * The feedback form is the only thing here that talks to us, and only when the
  * owner writes a message and clicks Send.
@@ -41,63 +40,29 @@ function soge_lookup_onboarding_activate() {
 }
 
 /**
- * The single review request. It is drawn inside our own settings page rather
- * than hooked to admin_notices: the dashboard belongs to the site owner, not to
- * us, and a plugin asking for a rating has no business appearing anywhere else.
- * Shown once after 14 days of use, and never again once declined.
+ * Carry an old "don't ask again" answer over to the shared review prompt.
+ *
+ * Earlier versions drew their own review request and stored the answer in
+ * lynbro_soge_review_dismissed. The one review request now comes from the shared Lynbro
+ * core, so a user who said "no" before is recorded as "never" in the core's
+ * per-user state and is not asked again.
+ *
+ * @return void
  */
-function soge_lookup_review_panel() {
-	if ( ! current_user_can( 'manage_options' ) ) {
+function soge_lookup_migrate_review_dismissal() {
+	$user_id = get_current_user_id();
+	if ( ! $user_id || ! class_exists( 'Lynbro_Core_Feedback' ) ) {
 		return;
 	}
-	if ( get_user_meta( get_current_user_id(), 'lynbro_soge_review_dismissed', true ) ) {
+	if ( ! get_user_meta( $user_id, 'lynbro_soge_review_dismissed', true ) ) {
 		return;
 	}
-
-	$activated = (int) get_option( 'lynbro_soge_activated_at', 0 );
-	if ( ! $activated || ( time() - $activated ) < 14 * DAY_IN_SECONDS ) {
-		return;
-	}
-
-	$dismiss_url = wp_nonce_url( add_query_arg( 'soge_dismiss_review', '1' ), 'soge_lookup_dismiss_review' );
-	?>
-	<div class="lynbro-section soge-review-ask">
-		<p>
-			<?php esc_html_e( 'Has Lynbro Soge Lookup been useful on your site? A short, honest review helps other Danish site owners find it — and tells us what to build next. Only if you have a minute.', 'lynbro-soge-lookup' ); ?>
-		</p>
-		<p>
-			<a class="button button-primary" href="https://wordpress.org/support/plugin/lynbro-soge-lookup/reviews/#new-post" target="_blank" rel="noopener noreferrer">
-				<?php esc_html_e( '★ Write a review', 'lynbro-soge-lookup' ); ?>
-			</a>
-			<a class="button" href="<?php echo esc_url( add_query_arg( 'tab', 'feedback', admin_url( 'admin.php?page=soge-lookup' ) ) ); ?>">
-				<?php esc_html_e( 'Tell us privately instead', 'lynbro-soge-lookup' ); ?>
-			</a>
-			<a class="button-link" href="<?php echo esc_url( $dismiss_url ); ?>">
-				<?php esc_html_e( 'No thanks, don’t ask again', 'lynbro-soge-lookup' ); ?>
-			</a>
-		</p>
-	</div>
-	<?php
+	$state = get_user_meta( $user_id, Lynbro_Core_Feedback::USER_META, true );
+	$state = Lynbro_Core_Feedback::apply_answer( $state, 'lynbro-soge-lookup', 'never', time() );
+	update_user_meta( $user_id, Lynbro_Core_Feedback::USER_META, $state );
+	delete_user_meta( $user_id, 'lynbro_soge_review_dismissed' );
 }
-
-/**
- * Remember "don't ask again", per user.
- */
-function soge_lookup_dismiss_review() {
-	if ( empty( $_GET['soge_dismiss_review'] ) ) { // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- nonce checked below.
-		return;
-	}
-	if ( ! current_user_can( 'manage_options' ) ) {
-		return;
-	}
-	check_admin_referer( 'soge_lookup_dismiss_review' );
-
-	update_user_meta( get_current_user_id(), 'lynbro_soge_review_dismissed', 1 );
-
-	wp_safe_redirect( remove_query_arg( array( 'soge_dismiss_review', '_wpnonce' ) ) );
-	exit;
-}
-add_action( 'admin_init', 'soge_lookup_dismiss_review' );
+add_action( 'admin_init', 'soge_lookup_migrate_review_dismissal' );
 
 /**
  * A quiet rating line in the admin footer — on our screen only.
